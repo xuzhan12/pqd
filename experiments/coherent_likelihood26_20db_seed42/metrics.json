@@ -1,0 +1,28 @@
+{
+  "weights": [
+    1.0,
+    0.75
+  ],
+  "validation_correct": 7395,
+  "data_sha256": {
+    "train": "c9656670dbc4e7b65dee2c686426d10d4644f6c99743f95b51c63fda6d48a395",
+    "val": "9e6729a0b37ecabe9d01b12d1cc01851d638a360099650dd258579cf9b37a425",
+    "test": "48bd4a6e3550e1aae5834e94d6b9176446f68a0fedb71f5eecbe5ba844552ba5"
+  },
+  "fresh_seed": 20261231,
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "test": {
+    "n": 7800,
+    "prior": 7386,
+    "correct": 7392,
+    "gained": 25,
+    "lost": 19
+  },
+  "fresh": {
+    "n": 7800,
+    "prior": 7387,
+    "correct": 7404,
+    "gained": 31,
+    "lost": 14
+  }
+}
