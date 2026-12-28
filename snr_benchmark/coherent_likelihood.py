@@ -68,8 +68,8 @@ def main():
               (BASE/"best.pt",PHYS/"head.pt",JOINT/"head.pt",MATCH/"head.pt")]
     rep=build_model("dual_spectral_bands",26).cuda().eval()
     rep.load_state_dict(ck["model"])
-    old,joint=[Correction(len(a["mean"])).cuda().eval() for a in (prev,fit)]
-    old.load_state_dict(prev["head"])
+    old_head,joint=[Correction(len(a["mean"])).cuda().eval() for a in (prev,fit)]
+    old_head.load_state_dict(prev["head"])
     joint.load_state_dict(fit["model"])
     det=nn.Sequential(nn.Linear(len(matched["mean"]),48),nn.SiLU(),nn.Linear(48,1)).cuda().eval()
     det.load_state_dict(matched["detector"])
@@ -88,7 +88,7 @@ def main():
         else:
             x,y=noisy_split(DEFAULT_DATA_DIR,split,"20dB",42)
             assert sha256(x)==hashes[split]
-        z,stats=extract(x,rep,ck,old,prev,joint,fit,bank)
+        z,stats=extract(x,rep,ck,old_head,prev,joint,fit,bank)
         _,a,b=matched["choice"]
         z+=(a*det((stats-matched["mean"])/matched["std"])+b)*tags
         old_pred=z.argmax(1)
