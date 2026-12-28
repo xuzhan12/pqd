@@ -19,7 +19,7 @@ def basis(t, frequencies):
     return torch.cat((angle.cos(),angle.sin()),0)
 
 
-def components(x):
+def components(x, return_residual=False):
     batch, n = x.shape
     t = torch.arange(n,device=x.device)/6400
     time = torch.arange(n,device=x.device)
@@ -83,7 +83,10 @@ def components(x):
         blocks=r.unfold(1,size,max(1,size//8))
         features.extend((blocks.mean(-1).abs().amax(1,keepdim=True),
                          blocks.square().mean(-1).amax(1,keepdim=True)))
-    return torch.cat(features,1)
+    values = torch.cat(features,1)
+    if return_residual:
+        return values, r, (starts[i] + ends[i,j]) / 2, change
+    return values
 
 
 def main():
