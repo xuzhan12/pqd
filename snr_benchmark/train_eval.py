@@ -116,7 +116,8 @@ def predict(model, x, batch_size=512):
     return torch.cat(predictions).numpy()
 
 
-def train_and_evaluate(model, splits, recipe, out_dir, info, log=print, device=None):
+def train_and_evaluate(model, splits, recipe, out_dir, info, log=print, device=None,
+                       augment_fn=augment, normalization_source=None):
     """Train on splits['train'], pick the epoch on splits['val'], report splits['test'].
 
     Waveforms are standardized with the training mean/std and the whole dataset
@@ -130,7 +131,7 @@ def train_and_evaluate(model, splits, recipe, out_dir, info, log=print, device=N
     class_names = list(info['class_names'])
     n_classes = len(class_names)
     y = {split: y for split, (_, y) in splits.items()}
-    train_x = splits['train'][0]
+    train_x = splits['train'][0] if normalization_source is None else normalization_source
     mean, std = float(train_x.mean(dtype=np.float64)), float(train_x.std(dtype=np.float64))
     tensors = {split: torch.from_numpy(np.ascontiguousarray(x)).to(device) for split, (x, _) in splits.items()}
     for x in tensors.values():
@@ -160,7 +161,7 @@ def train_and_evaluate(model, splits, recipe, out_dir, info, log=print, device=N
         correct = 0
         for start in range(0, len(order), recipe.batch_size):
             index = order[start:start + recipe.batch_size]
-            x, target = augment(train_x[index], recipe), labels['train'][index]
+            x, target = augment_fn(train_x[index], recipe), labels['train'][index]
             with torch.autocast(device, dtype=autocast or torch.float16, enabled=autocast is not None):
                 logits, aux = forward_model(model, x)
                 loss = loss_fn(logits, target) + recipe.aux_cls_weight * sum(loss_fn(b, target) for b in aux)
