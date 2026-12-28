@@ -1,0 +1,35 @@
+{
+  "seed": 20270101,
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "strata": [
+    {
+      "harmonic": false,
+      "tone": false,
+      "n": 250000,
+      "errors": 22089
+    },
+    {
+      "harmonic": false,
+      "tone": true,
+      "n": 250000,
+      "errors": 30559
+    },
+    {
+      "harmonic": true,
+      "tone": false,
+      "n": 250000,
+      "errors": 22115
+    },
+    {
+      "harmonic": true,
+      "tone": true,
+      "n": 250000,
+      "errors": 30757
+    }
+  ],
+  "pair_error": 0.10552,
+  "one_sided_confidence": 0.99,
+  "pair_error_lower": 0.10400257287061486,
+  "overall_population_upper": 0.9839996041737515,
+  "equivalent_expected_errors_lower": 124.80308744473783
+}
