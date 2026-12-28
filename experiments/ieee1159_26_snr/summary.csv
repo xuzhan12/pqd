@@ -1,0 +1,37 @@
+﻿condition,model,snr_db,best_epoch,epochs_run,best_val_accuracy,test_accuracy,test_macro_f1,n_parameters
+20dB,2D-DSCNN,20.0,23,38,89.885,89.692,89.693,677050
+20dB,2D-DSCNN (tone + envelope bands),20.0,20,35,91.679,91.333,91.345,677050
+20dB,2D-DSCNN (tone band),20.0,18,33,90.756,90.910,90.965,677050
+20dB,DualBranchRepVGG (raw input),20.0,91,100,86.808,87.051,87.056,790160
+20dB,"DualBranchRepVGG (scalogram, 1-D branches, no HF aux loss)",20.0,31,46,88.397,88.244,88.275,834230
+20dB,"DualBranchRepVGG (1-D LF + 2-D HF, tone + envelope bands, no HF aux loss)",20.0,64,79,90.590,90.077,90.130,584822
+20dB,"DualBranchRepVGG (1-D LF + 2-D HF, no HF aux loss)",20.0,99,100,88.179,87.795,87.879,584822
+20dB,"DualBranchRepVGG (1-D LF + 2-D HF, tone band, no HF aux loss)",20.0,47,62,90.282,89.821,89.895,584822
+20dB,RepVGG-A0,20.0,87,100,89.474,89.192,89.233,3178298
+30dB,2D-DSCNN,30.0,39,54,98.897,98.782,98.782,677050
+30dB,2D-DSCNN (tone + envelope bands),30.0,47,62,99.295,99.269,99.269,677050
+30dB,2D-DSCNN (tone band),30.0,36,51,99.205,99.051,99.051,677050
+30dB,DualBranchRepVGG (raw input),30.0,86,100,96.692,96.449,96.445,790160
+30dB,"DualBranchRepVGG (scalogram, 1-D branches, no HF aux loss)",30.0,25,40,97.577,97.808,97.805,834230
+30dB,"DualBranchRepVGG (1-D LF + 2-D HF, tone + envelope bands, no HF aux loss)",30.0,41,56,99.077,99.013,99.013,584822
+30dB,"DualBranchRepVGG (1-D LF + 2-D HF, no HF aux loss)",30.0,47,62,98.705,98.769,98.768,584822
+30dB,"DualBranchRepVGG (1-D LF + 2-D HF, tone band, no HF aux loss)",30.0,91,100,99.295,99.077,99.077,584822
+30dB,RepVGG-A0,30.0,92,100,97.795,98.026,98.014,3178298
+40dB,2D-DSCNN,40.0,50,65,99.603,99.603,99.602,677050
+40dB,2D-DSCNN (tone + envelope bands),40.0,47,62,99.538,99.603,99.603,677050
+40dB,2D-DSCNN (tone band),40.0,46,61,99.577,99.577,99.577,677050
+40dB,DualBranchRepVGG (raw input),40.0,100,100,98.090,98.051,98.043,790160
+40dB,"DualBranchRepVGG (scalogram, 1-D branches, no HF aux loss)",40.0,81,96,99.192,99.038,99.038,834230
+40dB,"DualBranchRepVGG (1-D LF + 2-D HF, tone + envelope bands, no HF aux loss)",40.0,31,46,99.321,99.462,99.461,584822
+40dB,"DualBranchRepVGG (1-D LF + 2-D HF, no HF aux loss)",40.0,46,61,99.474,99.436,99.436,584822
+40dB,"DualBranchRepVGG (1-D LF + 2-D HF, tone band, no HF aux loss)",40.0,62,77,99.462,99.538,99.538,584822
+40dB,RepVGG-A0,40.0,87,100,98.974,98.859,98.857,3178298
+clean,2D-DSCNN,,28,43,99.603,99.500,99.500,677050
+clean,2D-DSCNN (tone + envelope bands),,62,77,99.654,99.692,99.692,677050
+clean,2D-DSCNN (tone band),,38,53,99.603,99.590,99.590,677050
+clean,DualBranchRepVGG (raw input),,71,86,98.244,98.205,98.195,790160
+clean,"DualBranchRepVGG (scalogram, 1-D branches, no HF aux loss)",,75,90,98.885,98.731,98.731,834230
+clean,"DualBranchRepVGG (1-D LF + 2-D HF, tone + envelope bands, no HF aux loss)",,60,75,99.538,99.603,99.603,584822
+clean,"DualBranchRepVGG (1-D LF + 2-D HF, no HF aux loss)",,51,66,99.385,99.385,99.384,584822
+clean,"DualBranchRepVGG (1-D LF + 2-D HF, tone band, no HF aux loss)",,68,83,99.526,99.564,99.564,584822
+clean,RepVGG-A0,,87,100,98.423,98.333,98.329,3178298

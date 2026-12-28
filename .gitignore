@@ -1,0 +1,27 @@
+__pycache__/
+*.pyc
+.test-deps/
+.test-mpl/
+
+# Numeric arrays, weights and caches: large and regenerable from the generators.
+*.npy
+*.npz
+*.pt
+*.pth
+*.joblib
+*.pkl
+*.h5
+*.tfevents*
+
+# Logs and scratch output
+*.log
+runs/
+checkpoints/
+tmpu6zcbd2s/
+dev_r*/candidates*.csv
+
+# IDE / editor / agent tooling
+.idea/
+.vscode/
+.history/
+.zcode/
