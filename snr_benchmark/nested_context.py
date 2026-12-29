@@ -67,6 +67,8 @@ def frozen_short():
         for group,labels in enumerate(GROUPS):
             ids=torch.tensor([RECIPES.index(r) for r in labels],device="cuda")
             ix=torch.where(torch.isin(pred,ids))[0]
+            if not ix.numel():
+                continue
             q=z[ix[:,None],ids]
             ll=torch.cat([marginal(w.cuda(),bool(group)) for w in torch.from_numpy(x[ix.cpu().numpy()]).split(96)])
             fused=(1-weights[group])*q+weights[group]*ll
