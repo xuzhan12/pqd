@@ -1,0 +1,26 @@
+{
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "fresh_seed": 20270103,
+  "cut": 12,
+  "val": {
+    "n": 7800,
+    "prior": 7732,
+    "correct": 7736,
+    "gained": 4,
+    "lost": 0
+  },
+  "test": {
+    "n": 7800,
+    "prior": 7716,
+    "correct": 7719,
+    "gained": 3,
+    "lost": 0
+  },
+  "fresh": {
+    "n": 7800,
+    "prior": 7695,
+    "correct": 7704,
+    "gained": 9,
+    "lost": 0
+  }
+}
