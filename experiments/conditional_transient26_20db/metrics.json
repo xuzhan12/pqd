@@ -1,0 +1,22 @@
+{
+  "seeds": [
+    8103731,
+    8103732,
+    8103733
+  ],
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "cuts": {
+    "0": null,
+    "1": null,
+    "18": null
+  },
+  "results": {
+    "val": {
+      "n": 7800,
+      "prior": 7779,
+      "correct": 7779,
+      "gained": 0,
+      "lost": 0
+    }
+  }
+}
