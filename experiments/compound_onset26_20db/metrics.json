@@ -1,0 +1,30 @@
+{
+  "pair": [
+    18,
+    23
+  ],
+  "audit_seed": 20270103,
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "threshold": 0.5,
+  "val": {
+    "n": 7800,
+    "correct": 7588,
+    "previous": 7580,
+    "gained": 12,
+    "lost": 4
+  },
+  "test": {
+    "n": 7800,
+    "correct": 7563,
+    "previous": 7557,
+    "gained": 10,
+    "lost": 4
+  },
+  "fresh": {
+    "n": 7800,
+    "correct": 7561,
+    "previous": 7560,
+    "gained": 9,
+    "lost": 8
+  }
+}
