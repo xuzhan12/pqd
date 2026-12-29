@@ -1,0 +1,89 @@
+{
+  "cutoff_hz": 130,
+  "transition_hz": [
+    110,
+    150
+  ],
+  "results": {
+    "val": {
+      "n": 7800,
+      "baseline": 7776,
+      "hard": {
+        "correct": 7776,
+        "changed": 0,
+        "gained": 0,
+        "lost": 0
+      },
+      "overlap": {
+        "correct": 7776,
+        "changed": 0,
+        "gained": 0,
+        "lost": 0
+      }
+    },
+    "test": {
+      "n": 7800,
+      "baseline": 7767,
+      "hard": {
+        "correct": 7767,
+        "changed": 0,
+        "gained": 0,
+        "lost": 0
+      },
+      "overlap": {
+        "correct": 7767,
+        "changed": 0,
+        "gained": 0,
+        "lost": 0
+      }
+    },
+    "7310401": {
+      "n": 7800,
+      "baseline": 7757,
+      "hard": {
+        "correct": 7757,
+        "changed": 0,
+        "gained": 0,
+        "lost": 0
+      },
+      "overlap": {
+        "correct": 7757,
+        "changed": 0,
+        "gained": 0,
+        "lost": 0
+      }
+    },
+    "7310402": {
+      "n": 7800,
+      "baseline": 7754,
+      "hard": {
+        "correct": 7754,
+        "changed": 0,
+        "gained": 0,
+        "lost": 0
+      },
+      "overlap": {
+        "correct": 7754,
+        "changed": 0,
+        "gained": 0,
+        "lost": 0
+      }
+    },
+    "7310403": {
+      "n": 7800,
+      "baseline": 7745,
+      "hard": {
+        "correct": 7745,
+        "changed": 0,
+        "gained": 0,
+        "lost": 0
+      },
+      "overlap": {
+        "correct": 7745,
+        "changed": 0,
+        "gained": 0,
+        "lost": 0
+      }
+    }
+  }
+}
