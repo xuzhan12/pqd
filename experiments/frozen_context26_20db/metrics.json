@@ -1,0 +1,26 @@
+{
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "audit_seeds": [
+    4301801,
+    4301802,
+    4301803
+  ],
+  "results": {
+    "test": {
+      "correct": 7729,
+      "n": 7800
+    },
+    "4301801": {
+      "correct": 7721,
+      "n": 7800
+    },
+    "4301802": {
+      "correct": 7727,
+      "n": 7800
+    },
+    "4301803": {
+      "correct": 7727,
+      "n": 7800
+    }
+  }
+}
