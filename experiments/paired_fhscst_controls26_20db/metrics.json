@@ -1,0 +1,205 @@
+{
+  "selected": "12_paired_complex",
+  "results": {
+    "val": {
+      "direct": {
+        "correct": 7776,
+        "n": 7800,
+        "gained_by_fhscst": 0,
+        "lost_by_fhscst": 0
+      },
+      "original_0.8": {
+        "correct": 7745,
+        "n": 7800,
+        "gained_by_fhscst": 31,
+        "lost_by_fhscst": 0
+      },
+      "peak_magnitude": {
+        "correct": 7758,
+        "n": 7800,
+        "gained_by_fhscst": 18,
+        "lost_by_fhscst": 0
+      },
+      "paired_magnitude": {
+        "correct": 7776,
+        "n": 7800,
+        "gained_by_fhscst": 0,
+        "lost_by_fhscst": 0
+      },
+      "paired_complex": {
+        "correct": 7776,
+        "n": 7800,
+        "gained_by_fhscst": 0,
+        "lost_by_fhscst": 0
+      },
+      "rectangular_complex": {
+        "correct": 7764,
+        "n": 7800,
+        "gained_by_fhscst": 12,
+        "lost_by_fhscst": 0
+      }
+    },
+    "test": {
+      "direct": {
+        "correct": 7770,
+        "n": 7800,
+        "gained_by_fhscst": 1,
+        "lost_by_fhscst": 4
+      },
+      "original_0.8": {
+        "correct": 7729,
+        "n": 7800,
+        "gained_by_fhscst": 43,
+        "lost_by_fhscst": 5
+      },
+      "peak_magnitude": {
+        "correct": 7752,
+        "n": 7800,
+        "gained_by_fhscst": 19,
+        "lost_by_fhscst": 4
+      },
+      "paired_magnitude": {
+        "correct": 7770,
+        "n": 7800,
+        "gained_by_fhscst": 1,
+        "lost_by_fhscst": 4
+      },
+      "paired_complex": {
+        "correct": 7767,
+        "n": 7800,
+        "gained_by_fhscst": 0,
+        "lost_by_fhscst": 0
+      },
+      "rectangular_complex": {
+        "correct": 7758,
+        "n": 7800,
+        "gained_by_fhscst": 13,
+        "lost_by_fhscst": 4
+      }
+    },
+    "7310401": {
+      "direct": {
+        "correct": 7761,
+        "n": 7800,
+        "gained_by_fhscst": 1,
+        "lost_by_fhscst": 5
+      },
+      "original_0.8": {
+        "correct": 7727,
+        "n": 7800,
+        "gained_by_fhscst": 35,
+        "lost_by_fhscst": 5
+      },
+      "peak_magnitude": {
+        "correct": 7748,
+        "n": 7800,
+        "gained_by_fhscst": 14,
+        "lost_by_fhscst": 5
+      },
+      "paired_magnitude": {
+        "correct": 7759,
+        "n": 7800,
+        "gained_by_fhscst": 2,
+        "lost_by_fhscst": 4
+      },
+      "paired_complex": {
+        "correct": 7757,
+        "n": 7800,
+        "gained_by_fhscst": 0,
+        "lost_by_fhscst": 0
+      },
+      "rectangular_complex": {
+        "correct": 7753,
+        "n": 7800,
+        "gained_by_fhscst": 9,
+        "lost_by_fhscst": 5
+      }
+    },
+    "7310402": {
+      "direct": {
+        "correct": 7756,
+        "n": 7800,
+        "gained_by_fhscst": 1,
+        "lost_by_fhscst": 3
+      },
+      "original_0.8": {
+        "correct": 7732,
+        "n": 7800,
+        "gained_by_fhscst": 26,
+        "lost_by_fhscst": 4
+      },
+      "peak_magnitude": {
+        "correct": 7746,
+        "n": 7800,
+        "gained_by_fhscst": 12,
+        "lost_by_fhscst": 4
+      },
+      "paired_magnitude": {
+        "correct": 7756,
+        "n": 7800,
+        "gained_by_fhscst": 1,
+        "lost_by_fhscst": 3
+      },
+      "paired_complex": {
+        "correct": 7754,
+        "n": 7800,
+        "gained_by_fhscst": 0,
+        "lost_by_fhscst": 0
+      },
+      "rectangular_complex": {
+        "correct": 7749,
+        "n": 7800,
+        "gained_by_fhscst": 8,
+        "lost_by_fhscst": 3
+      }
+    },
+    "7310403": {
+      "direct": {
+        "correct": 7754,
+        "n": 7800,
+        "gained_by_fhscst": 0,
+        "lost_by_fhscst": 9
+      },
+      "original_0.8": {
+        "correct": 7716,
+        "n": 7800,
+        "gained_by_fhscst": 38,
+        "lost_by_fhscst": 9
+      },
+      "peak_magnitude": {
+        "correct": 7737,
+        "n": 7800,
+        "gained_by_fhscst": 14,
+        "lost_by_fhscst": 6
+      },
+      "paired_magnitude": {
+        "correct": 7747,
+        "n": 7800,
+        "gained_by_fhscst": 2,
+        "lost_by_fhscst": 4
+      },
+      "paired_complex": {
+        "correct": 7745,
+        "n": 7800,
+        "gained_by_fhscst": 0,
+        "lost_by_fhscst": 0
+      },
+      "rectangular_complex": {
+        "correct": 7740,
+        "n": 7800,
+        "gained_by_fhscst": 11,
+        "lost_by_fhscst": 6
+      }
+    }
+  },
+  "direct_cuts": {
+    "0_5": 4,
+    "4_15": 4,
+    "8_17": 4,
+    "2_11": 4,
+    "10_18": 4,
+    "12_20": 4,
+    "0_9": 6,
+    "4_16": 6
+  }
+}
