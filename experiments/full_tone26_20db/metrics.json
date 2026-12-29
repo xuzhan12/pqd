@@ -1,0 +1,31 @@
+{
+  "audit_seed": 20270103,
+  "thresholds": {
+    "(0, 9)": 0.0,
+    "(4, 16)": 1.0
+  },
+  "val": {
+    "n": 7800,
+    "prior": 7588,
+    "correct": 7601,
+    "gained": 17,
+    "lost": 4,
+    "prior_am_only": 142
+  },
+  "test": {
+    "n": 7800,
+    "prior": 7563,
+    "correct": 7571,
+    "gained": 17,
+    "lost": 9,
+    "prior_am_only": 154
+  },
+  "fresh": {
+    "n": 7800,
+    "prior": 7561,
+    "correct": 7570,
+    "gained": 16,
+    "lost": 7,
+    "prior_am_only": 139
+  }
+}
