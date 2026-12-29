@@ -1,0 +1,25 @@
+{
+  "seeds": [
+    6839211,
+    6839212,
+    6839213
+  ],
+  "results": {
+    "6839201": {
+      "n": 7800,
+      "prior": 7765,
+      "correct": 7771,
+      "gained": 6,
+      "lost": 0
+    },
+    "val": {
+      "n": 7800,
+      "prior": 7780,
+      "correct": 7779,
+      "gained": 0,
+      "lost": 1
+    }
+  },
+  "margin": 3,
+  "rejected_on": "val"
+}
