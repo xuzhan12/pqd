@@ -13,9 +13,7 @@ from snr_benchmark.joint_harmonic import components
 OUT = Path("experiments/midpoint26_20db")
 
 
-def evidence(x):
-    _, resid, _, _ = components(x,return_residual=True)
-    var = x.square().mean(1)/101
+def event_log_prior(x,var):
     t = torch.arange(ctx.N,device=x.device)
     h = torch.stack([fn(2*math.pi*50*t/ctx.FS) for fn in (torch.cos,torch.sin)])
     c = x@h.T
@@ -41,6 +39,13 @@ def evidence(x):
     prior.scatter_add_(1,midpoint.expand(len(x),-1),prob)
     prior = F.avg_pool1d(F.pad(prior[:,None],(2,2)),5,stride=1)[:,0]
     prior = (prior/prior.sum(1,keepdim=True)).clamp_min(1e-35).log()
+    return prior
+
+
+def evidence(x):
+    _, resid, _, _ = components(x,return_residual=True)
+    var = x.square().mean(1)/101
+    prior = event_log_prior(x,var)
     u = torch.arange(128,device=x.device)
     hz = torch.arange(500,1201,25,device=x.device)
     scores = []
