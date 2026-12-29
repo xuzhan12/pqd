@@ -1,0 +1,138 @@
+{
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "blind_seeds": [
+    8420511,
+    8420512,
+    8420513
+  ],
+  "cuts": {
+    "hard400_0": 0.0,
+    "overlap_0": 0.0,
+    "hard400_1": 0.0,
+    "overlap_1": 0.0,
+    "hard400_18": 0.5,
+    "overlap_18": 0.5
+  },
+  "results": {
+    "val": {
+      "baseline": 7776,
+      "n": 7800,
+      "hard400": {
+        "correct": 7773,
+        "gained": 5,
+        "lost": 8,
+        "pairs": {
+          "0": -5,
+          "1": 1,
+          "18": 1
+        }
+      },
+      "overlap": {
+        "correct": 7775,
+        "gained": 5,
+        "lost": 6,
+        "pairs": {
+          "0": -3,
+          "1": 1,
+          "18": 1
+        }
+      }
+    },
+    "test": {
+      "baseline": 7767,
+      "n": 7800,
+      "hard400": {
+        "correct": 7765,
+        "gained": 3,
+        "lost": 5,
+        "pairs": {
+          "0": -1,
+          "1": 0,
+          "18": -1
+        }
+      },
+      "overlap": {
+        "correct": 7766,
+        "gained": 3,
+        "lost": 4,
+        "pairs": {
+          "0": 0,
+          "1": 0,
+          "18": -1
+        }
+      }
+    },
+    "8420511": {
+      "baseline": 7756,
+      "n": 7800,
+      "hard400": {
+        "correct": 7754,
+        "gained": 3,
+        "lost": 5,
+        "pairs": {
+          "0": -3,
+          "1": 1,
+          "18": 0
+        }
+      },
+      "overlap": {
+        "correct": 7755,
+        "gained": 4,
+        "lost": 5,
+        "pairs": {
+          "0": -3,
+          "1": 2,
+          "18": 0
+        }
+      }
+    },
+    "8420512": {
+      "baseline": 7775,
+      "n": 7800,
+      "hard400": {
+        "correct": 7769,
+        "gained": 5,
+        "lost": 11,
+        "pairs": {
+          "0": -1,
+          "1": -3,
+          "18": -2
+        }
+      },
+      "overlap": {
+        "correct": 7770,
+        "gained": 4,
+        "lost": 9,
+        "pairs": {
+          "0": 1,
+          "1": -2,
+          "18": -4
+        }
+      }
+    },
+    "8420513": {
+      "baseline": 7758,
+      "n": 7800,
+      "hard400": {
+        "correct": 7755,
+        "gained": 6,
+        "lost": 9,
+        "pairs": {
+          "0": -3,
+          "1": 0,
+          "18": 0
+        }
+      },
+      "overlap": {
+        "correct": 7756,
+        "gained": 4,
+        "lost": 6,
+        "pairs": {
+          "0": -3,
+          "1": 0,
+          "18": 1
+        }
+      }
+    }
+  }
+}
