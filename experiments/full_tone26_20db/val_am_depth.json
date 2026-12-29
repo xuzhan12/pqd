@@ -1,0 +1,34 @@
+{
+  "split": "validation",
+  "correct": 7601,
+  "n": 7800,
+  "false_positive": 27,
+  "without_am": 5100,
+  "am_only_errors": 142,
+  "bins": [
+    {
+      "lower_percent": 1,
+      "upper_percent": 2,
+      "n": 541,
+      "missed": 116
+    },
+    {
+      "lower_percent": 2,
+      "upper_percent": 3,
+      "n": 562,
+      "missed": 2
+    },
+    {
+      "lower_percent": 3,
+      "upper_percent": 4,
+      "n": 552,
+      "missed": 0
+    },
+    {
+      "lower_percent": 4,
+      "upper_percent": 6,
+      "n": 1045,
+      "missed": 0
+    }
+  ]
+}
