@@ -1,0 +1,22 @@
+{
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "split": "test",
+  "results": {
+    "20dB": {
+      "correct": 7729,
+      "n": 7800
+    },
+    "30dB": {
+      "correct": 7774,
+      "n": 7800
+    },
+    "40dB": {
+      "correct": 7777,
+      "n": 7800
+    },
+    "clean": {
+      "correct": 7777,
+      "n": 7800
+    }
+  }
+}
