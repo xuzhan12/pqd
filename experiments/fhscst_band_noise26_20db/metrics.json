@@ -1,0 +1,133 @@
+{
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "seeds": [
+    9631701,
+    9631702,
+    9631703
+  ],
+  "cuts": {
+    "equal_0": 0.0,
+    "adaptive_0": 0.0,
+    "equal_1": 0.0,
+    "adaptive_1": 0.0,
+    "equal_18": 0.5,
+    "adaptive_18": -0.5
+  },
+  "results": {
+    "val": {
+      "n": 7800,
+      "baseline": 7776,
+      "weight_ratio_quantiles": [
+        0.8898532152175903,
+        1.0393929481506348,
+        1.194610345363617
+      ],
+      "equal": {
+        "correct": 7775,
+        "gained": 0,
+        "lost": 1
+      },
+      "adaptive": {
+        "correct": 7775,
+        "gained": 2,
+        "lost": 3
+      },
+      "adaptive_vs_equal": {
+        "gained": 2,
+        "lost": 2
+      }
+    },
+    "test": {
+      "n": 7800,
+      "baseline": 7767,
+      "weight_ratio_quantiles": [
+        0.8971078991889954,
+        1.0376063585281372,
+        1.1842123746871949
+      ],
+      "equal": {
+        "correct": 7767,
+        "gained": 0,
+        "lost": 0
+      },
+      "adaptive": {
+        "correct": 7768,
+        "gained": 2,
+        "lost": 1
+      },
+      "adaptive_vs_equal": {
+        "gained": 2,
+        "lost": 1
+      }
+    },
+    "9631701": {
+      "n": 7800,
+      "baseline": 7764,
+      "weight_ratio_quantiles": [
+        0.9016563534736634,
+        1.0401412844657898,
+        1.1932022213935853
+      ],
+      "equal": {
+        "correct": 7764,
+        "gained": 0,
+        "lost": 0
+      },
+      "adaptive": {
+        "correct": 7765,
+        "gained": 3,
+        "lost": 2
+      },
+      "adaptive_vs_equal": {
+        "gained": 3,
+        "lost": 2
+      }
+    },
+    "9631702": {
+      "n": 7800,
+      "baseline": 7764,
+      "weight_ratio_quantiles": [
+        0.9063495695590973,
+        1.0392868518829346,
+        1.193885123729706
+      ],
+      "equal": {
+        "correct": 7765,
+        "gained": 1,
+        "lost": 0
+      },
+      "adaptive": {
+        "correct": 7765,
+        "gained": 2,
+        "lost": 1
+      },
+      "adaptive_vs_equal": {
+        "gained": 2,
+        "lost": 2
+      }
+    },
+    "9631703": {
+      "n": 7800,
+      "baseline": 7748,
+      "weight_ratio_quantiles": [
+        0.9022027254104614,
+        1.0382362604141235,
+        1.194448709487915
+      ],
+      "equal": {
+        "correct": 7748,
+        "gained": 0,
+        "lost": 0
+      },
+      "adaptive": {
+        "correct": 7748,
+        "gained": 2,
+        "lost": 2
+      },
+      "adaptive_vs_equal": {
+        "gained": 2,
+        "lost": 2
+      }
+    }
+  }
+}
