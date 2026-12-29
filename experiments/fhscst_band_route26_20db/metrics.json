@@ -1,0 +1,58 @@
+{
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "choices": {
+    "0": "baseline",
+    "1": "overlap",
+    "18": "overlap"
+  },
+  "cuts": {
+    "hard400_0": 0.0,
+    "overlap_0": 0.0,
+    "hard400_1": 0.0,
+    "overlap_1": 0.0,
+    "hard400_18": 0.5,
+    "overlap_18": 0.5
+  },
+  "seeds": [
+    9540621,
+    9540622,
+    9540623
+  ],
+  "results": {
+    "val": {
+      "n": 7800,
+      "base": 7776,
+      "correct": 7778,
+      "gained": 4,
+      "lost": 2
+    },
+    "test": {
+      "n": 7800,
+      "base": 7767,
+      "correct": 7766,
+      "gained": 2,
+      "lost": 3
+    },
+    "9540621": {
+      "n": 7800,
+      "base": 7767,
+      "correct": 7765,
+      "gained": 0,
+      "lost": 2
+    },
+    "9540622": {
+      "n": 7800,
+      "base": 7758,
+      "correct": 7760,
+      "gained": 3,
+      "lost": 1
+    },
+    "9540623": {
+      "n": 7800,
+      "base": 7757,
+      "correct": 7760,
+      "gained": 6,
+      "lost": 3
+    }
+  }
+}
