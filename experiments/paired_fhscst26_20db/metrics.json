@@ -1,0 +1,213 @@
+{
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "blind_seeds": [
+    7310401,
+    7310402,
+    7310403
+  ],
+  "results": {
+    "val": {
+      "n": 7800,
+      "baseline": 7745,
+      "4_peak_magnitude": 7745,
+      "4_paired_magnitude": 7745,
+      "4_paired_complex": 7745,
+      "4_rectangular_complex": 7745,
+      "8_peak_magnitude": 7746,
+      "8_paired_magnitude": 7768,
+      "8_paired_complex": 7768,
+      "8_rectangular_complex": 7759,
+      "12_peak_magnitude": 7758,
+      "12_paired_magnitude": 7776,
+      "12_paired_complex": 7776,
+      "12_rectangular_complex": 7764
+    },
+    "test": {
+      "n": 7800,
+      "baseline": 7729,
+      "4_peak_magnitude": 7729,
+      "4_paired_magnitude": 7729,
+      "4_paired_complex": 7729,
+      "4_rectangular_complex": 7729,
+      "8_peak_magnitude": 7734,
+      "8_paired_magnitude": 7749,
+      "8_paired_complex": 7755,
+      "8_rectangular_complex": 7749,
+      "12_peak_magnitude": 7752,
+      "12_paired_magnitude": 7770,
+      "12_paired_complex": 7767,
+      "12_rectangular_complex": 7758
+    },
+    "7310401": {
+      "n": 7800,
+      "baseline": 7727,
+      "4_peak_magnitude": 7727,
+      "4_paired_magnitude": 7727,
+      "4_paired_complex": 7727,
+      "4_rectangular_complex": 7727,
+      "8_peak_magnitude": 7732,
+      "8_paired_magnitude": 7747,
+      "8_paired_complex": 7748,
+      "8_rectangular_complex": 7746,
+      "12_peak_magnitude": 7748,
+      "12_paired_magnitude": 7759,
+      "12_paired_complex": 7757,
+      "12_rectangular_complex": 7753
+    },
+    "7310402": {
+      "n": 7800,
+      "baseline": 7732,
+      "4_peak_magnitude": 7732,
+      "4_paired_magnitude": 7732,
+      "4_paired_complex": 7732,
+      "4_rectangular_complex": 7732,
+      "8_peak_magnitude": 7726,
+      "8_paired_magnitude": 7742,
+      "8_paired_complex": 7739,
+      "8_rectangular_complex": 7741,
+      "12_peak_magnitude": 7746,
+      "12_paired_magnitude": 7756,
+      "12_paired_complex": 7754,
+      "12_rectangular_complex": 7749
+    },
+    "7310403": {
+      "n": 7800,
+      "baseline": 7716,
+      "4_peak_magnitude": 7716,
+      "4_paired_magnitude": 7716,
+      "4_paired_complex": 7716,
+      "4_rectangular_complex": 7716,
+      "8_peak_magnitude": 7713,
+      "8_paired_magnitude": 7733,
+      "8_paired_complex": 7730,
+      "8_rectangular_complex": 7733,
+      "12_peak_magnitude": 7737,
+      "12_paired_magnitude": 7747,
+      "12_paired_complex": 7745,
+      "12_rectangular_complex": 7740
+    }
+  },
+  "selected": "12_paired_complex",
+  "cuts": {
+    "4_peak_magnitude": {
+      "0_5": null,
+      "4_15": null,
+      "8_17": null,
+      "2_11": null,
+      "10_18": null,
+      "12_20": null,
+      "0_9": null,
+      "4_16": null
+    },
+    "4_paired_magnitude": {
+      "0_5": null,
+      "4_15": null,
+      "8_17": null,
+      "2_11": null,
+      "10_18": null,
+      "12_20": null,
+      "0_9": null,
+      "4_16": null
+    },
+    "4_paired_complex": {
+      "0_5": null,
+      "4_15": null,
+      "8_17": null,
+      "2_11": null,
+      "10_18": null,
+      "12_20": null,
+      "0_9": null,
+      "4_16": null
+    },
+    "4_rectangular_complex": {
+      "0_5": null,
+      "4_15": null,
+      "8_17": null,
+      "2_11": null,
+      "10_18": null,
+      "12_20": null,
+      "0_9": null,
+      "4_16": null
+    },
+    "8_peak_magnitude": {
+      "0_5": null,
+      "4_15": null,
+      "8_17": null,
+      "2_11": null,
+      "10_18": null,
+      "12_20": null,
+      "0_9": 7,
+      "4_16": null
+    },
+    "8_paired_magnitude": {
+      "0_5": 14,
+      "4_15": 14,
+      "8_17": 14,
+      "2_11": 12,
+      "10_18": null,
+      "12_20": 12,
+      "0_9": 7,
+      "4_16": 7
+    },
+    "8_paired_complex": {
+      "0_5": 12,
+      "4_15": 12,
+      "8_17": 9,
+      "2_11": 10,
+      "10_18": null,
+      "12_20": 9,
+      "0_9": 7,
+      "4_16": 7
+    },
+    "8_rectangular_complex": {
+      "0_5": null,
+      "4_15": null,
+      "8_17": null,
+      "2_11": null,
+      "10_18": null,
+      "12_20": null,
+      "0_9": 7,
+      "4_16": 8
+    },
+    "12_peak_magnitude": {
+      "0_5": null,
+      "4_15": null,
+      "8_17": null,
+      "2_11": null,
+      "10_18": null,
+      "12_20": null,
+      "0_9": 7,
+      "4_16": 6
+    },
+    "12_paired_magnitude": {
+      "0_5": 16,
+      "4_15": 14,
+      "8_17": 14,
+      "2_11": 14,
+      "10_18": 16,
+      "12_20": 12,
+      "0_9": 7,
+      "4_16": 8
+    },
+    "12_paired_complex": {
+      "0_5": 14,
+      "4_15": 12,
+      "8_17": 12,
+      "2_11": 10,
+      "10_18": 14,
+      "12_20": 9,
+      "0_9": 7,
+      "4_16": 8
+    },
+    "12_rectangular_complex": {
+      "0_5": null,
+      "4_15": null,
+      "8_17": null,
+      "2_11": null,
+      "10_18": null,
+      "12_20": null,
+      "0_9": 7,
+      "4_16": 8
+    }
+  }
+}
