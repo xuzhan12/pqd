@@ -42,22 +42,27 @@ def records(split):
     return x,y
 
 
-def row_scores(w):
+def synchronous_residual(w):
+    n = w.shape[1]
+    signs=1-2*(torch.arange(n//64,device=w.device)%2)
+    half=w.reshape(len(w),-1,64)
+    periodic=(half*signs[None,:,None]).mean(1)
+    return (half-periodic[:,None]*signs[None,:,None]).reshape_as(w)
+
+
+def row_scores(w, *, subtract_background=True, return_tone_rows=False):
     # Localized S coefficients at a fixed time lattice, computed by windowed
     # demodulation. 1280-sample Hann self-convolution and 320-sample hop.
     w=w.double()
     n=w.shape[1]
     carrier=torch.fft.rfft(w)[:,round(50*n/ctx.FS)]
     carrier=carrier/carrier.abs().clamp_min(1e-10)
-    signs=1-2*(torch.arange(n//64,device=w.device)%2)
-    half=w.reshape(len(w),-1,64)
-    periodic=(half*signs[None,:,None]).mean(1)
-    residual=(half-periodic[:,None]*signs[None,:,None]).reshape_as(w)
+    signal = synchronous_residual(w) if subtract_background else w
     L,H=1280,320
     h=torch.hann_window(L//2,device=w.device,dtype=w.dtype)
     win=torch.fft.irfft(torch.fft.rfft(h,n=L).square(),n=L)
     win=win/win.sum()
-    frames=residual.unfold(1,L,H)
+    frames=signal.unfold(1,L,H)
     k=torch.tensor([8,12,35,45,55,65],device=w.device)
     starts=torch.arange(frames.shape[1],device=w.device)*H/ctx.FS
     f=torch.linspace(5,20,121,dtype=w.dtype,device=w.device)
@@ -98,12 +103,14 @@ def row_scores(w):
         tone=rows[:,:,2:].mean(1).abs().square()/(var*energy[40])
         mag=(plus.abs().square()+minus.abs().square())/(energy*var)
         if not scans:
+            hann_tone_rows = tone
             keep=retained(50+f)&retained(50-f)
             peak_am=mag.masked_fill(~(keep&valid),0).amax(1)
             peak_tone=tone.masked_fill(~retained(hz[2:]),0).amax(1)
             scans.extend([(peak_am,peak_tone),(mag.masked_fill(~valid,-1).amax(1),tone.amax(1))])
         scans.append((am.amax(1),tone.amax(1)))
-    return torch.stack([torch.stack(pair,1) for pair in scans],1)
+    scores = torch.stack([torch.stack(pair,1) for pair in scans],1)
+    return (scores, hann_tone_rows) if return_tone_rows else scores
 
 
 def classify(old,y,features,cuts=None):
