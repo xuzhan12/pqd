@@ -117,7 +117,7 @@ def predict(model, x, batch_size=512):
 
 
 def train_and_evaluate(model, splits, recipe, out_dir, info, log=print, device=None,
-                       augment_fn=augment, normalization_source=None):
+                       augment_fn=augment, normalization_source=None, record_val_loss=False):
     """Train on splits['train'], pick the epoch on splits['val'], report splits['test'].
 
     Waveforms are standardized with the training mean/std and the whole dataset
@@ -173,7 +173,14 @@ def train_and_evaluate(model, splits, recipe, out_dir, info, log=print, device=N
             ema_update(ema, model, recipe.ema_decay, updates)
             loss_sum += loss.detach() * len(index)
             correct += int((logits.argmax(1) == target).sum())
-        val_accuracy = float(np.mean(predict(ema, val_x, recipe.batch_size) == y['val']))
+        if record_val_loss:
+            ema.eval()
+            with torch.no_grad():
+                logits = torch.cat([forward_model(ema, v)[0] for v in val_x.split(recipe.batch_size)])
+                val_loss = loss_fn(logits, labels['val']).item()
+                val_accuracy = float(np.mean(logits.argmax(1).cpu().numpy() == y['val']))
+        else:
+            val_accuracy = float(np.mean(predict(ema, val_x, recipe.batch_size) == y['val']))
         lr = opt.param_groups[0]['lr']
         scheduler.step(val_accuracy)
         if val_accuracy > best:
@@ -184,6 +191,8 @@ def train_and_evaluate(model, splits, recipe, out_dir, info, log=print, device=N
         history.append(dict(epoch=epoch, train_loss=float(loss_sum) / len(train_x),
                             train_accuracy=correct / len(train_x), val_accuracy=val_accuracy,
                             lr=lr, seconds=time.perf_counter() - started))
+        if record_val_loss:
+            history[-1]["val_loss"] = val_loss
         log(f"[{info['label']}/{info['condition']}] epoch {epoch:3d}/{recipe.epochs} "
             f"loss={history[-1]['train_loss']:.4f} train_acc={history[-1]['train_accuracy']:.4f} "
             f"val_acc={val_accuracy:.5f} lr={lr:g} ({history[-1]['seconds']:.1f}s)")
