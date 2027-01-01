@@ -1,0 +1,69 @@
+{
+  "configuration": {
+    "best_epoch": 10,
+    "validation_correct": [
+      5300,
+      6306,
+      5928,
+      6199,
+      6541,
+      6455,
+      6523,
+      5475,
+      6524,
+      6778,
+      6777,
+      6717,
+      6678,
+      6201,
+      6735,
+      6359,
+      6732,
+      6720,
+      6670
+    ]
+  },
+  "waveform_sha256": {
+    "train": "9c8198700a15b1b3805cb3fddcbf3f6d2a79d22550b16802c2d1352cc116e6b8",
+    "val": "575e46619c168eca7b8705d46530c6118394bcc81eb409362a8fdb153b550266",
+    "test": "daf960649b27e7dfaf012a7fffbc6e63ee29081a22cd6915364ec54820b88799",
+    "9448701": "f2508d15fff8e0380b85903d68d11b783b4d584a21cfdd1798c9c3c4698d1d93",
+    "9448702": "cb1218e4a43e008adb858ee4af2547910e7b08ebecc9044f6c8802e761637eaa",
+    "9448703": "5abb518cb34b0c5da7e47e49595918eaf393a50d1b33760792048ac76417bf49"
+  },
+  "results": {
+    "val": {
+      "correct": 6778,
+      "n": 7800,
+      "macro_f1": 0.8698011307836447
+    },
+    "test": {
+      "correct": 6843,
+      "n": 7800,
+      "macro_f1": 0.8778450573708751,
+      "full_gains": 942,
+      "full_losses": 12
+    },
+    "9448701": {
+      "correct": 6725,
+      "n": 7800,
+      "macro_f1": 0.862970155270435,
+      "full_gains": 1058,
+      "full_losses": 18
+    },
+    "9448702": {
+      "correct": 6818,
+      "n": 7800,
+      "macro_f1": 0.8745426821744604,
+      "full_gains": 961,
+      "full_losses": 15
+    },
+    "9448703": {
+      "correct": 6788,
+      "n": 7800,
+      "macro_f1": 0.8708816801286682,
+      "full_gains": 998,
+      "full_losses": 17
+    }
+  }
+}

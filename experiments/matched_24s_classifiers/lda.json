@@ -1,0 +1,60 @@
+{
+  "configuration": {
+    "chosen": {
+      "covariance_estimator": null,
+      "n_components": null,
+      "priors": null,
+      "shrinkage": 0.01,
+      "solver": "lsqr",
+      "store_covariance": false,
+      "tol": 0.0001
+    },
+    "validation_correct": [
+      6559,
+      6462
+    ]
+  },
+  "waveform_sha256": {
+    "train": "9c8198700a15b1b3805cb3fddcbf3f6d2a79d22550b16802c2d1352cc116e6b8",
+    "val": "575e46619c168eca7b8705d46530c6118394bcc81eb409362a8fdb153b550266",
+    "test": "daf960649b27e7dfaf012a7fffbc6e63ee29081a22cd6915364ec54820b88799",
+    "9448701": "f2508d15fff8e0380b85903d68d11b783b4d584a21cfdd1798c9c3c4698d1d93",
+    "9448702": "cb1218e4a43e008adb858ee4af2547910e7b08ebecc9044f6c8802e761637eaa",
+    "9448703": "5abb518cb34b0c5da7e47e49595918eaf393a50d1b33760792048ac76417bf49"
+  },
+  "results": {
+    "val": {
+      "correct": 6559,
+      "n": 7800,
+      "macro_f1": 0.843045415011373
+    },
+    "test": {
+      "correct": 6611,
+      "n": 7800,
+      "macro_f1": 0.8500927881037929,
+      "full_gains": 1172,
+      "full_losses": 10
+    },
+    "9448701": {
+      "correct": 6591,
+      "n": 7800,
+      "macro_f1": 0.8473270284291604,
+      "full_gains": 1188,
+      "full_losses": 14
+    },
+    "9448702": {
+      "correct": 6586,
+      "n": 7800,
+      "macro_f1": 0.8463196016186036,
+      "full_gains": 1189,
+      "full_losses": 11
+    },
+    "9448703": {
+      "correct": 6595,
+      "n": 7800,
+      "macro_f1": 0.8474559144318464,
+      "full_gains": 1186,
+      "full_losses": 12
+    }
+  }
+}
