@@ -1,0 +1,13 @@
+{
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "torch": "2.7.1+cu118",
+  "cuda": "11.8",
+  "batch": 1,
+  "precision": "fp32",
+  "sample_seed": 26013,
+  "batch_differences": 0,
+  "warmup": 50,
+  "repeats": 3,
+  "count": 1000
+}
