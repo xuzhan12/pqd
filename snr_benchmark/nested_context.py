@@ -44,7 +44,7 @@ def records(split):
     return clean,y
 
 
-def frozen_short():
+def frozen_short(*, physical_heads=True):
     ck,p,h,m=[torch.load(path,map_location="cuda",weights_only=True) for path in
               (BASE/"best.pt",PHYS/"head.pt",JOINT/"head.pt",MATCH/"head.pt")]
     rep=build_model("dual_spectral_bands",26).cuda().eval()
@@ -60,7 +60,7 @@ def frozen_short():
 
     @torch.no_grad()
     def evaluate(x):
-        z,s=extract(x,rep,ck,first,p,second,h,bank)
+        z,s=extract(x,rep,ck,first,p,second,h,bank,physical_heads=physical_heads)
         _,a,b=m["choice"]
         z+=(a*det((s-m["mean"])/m["std"])+b)*tags
         pred=z.argmax(1)

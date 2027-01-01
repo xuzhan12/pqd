@@ -1,0 +1,13 @@
+{
+  "seed": 2751901,
+  "am_cut": 9.306955799374963,
+  "tone_cut": 6.0859769268560875,
+  "fs": 6400,
+  "steady_samples": 14080,
+  "nominal_snr": 20,
+  "python": "3.12.1",
+  "torch": "2.7.1+cu118",
+  "numpy": "2.3.1",
+  "cuda": "11.8",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+}

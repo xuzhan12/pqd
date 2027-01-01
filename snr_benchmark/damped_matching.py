@@ -43,12 +43,13 @@ def transient_features(r,mid,change,bank):
 
 
 @torch.no_grad()
-def extract(x,rep,ck,old,prev,joint,fit,bank):
+def extract(x,rep,ck,old,prev,joint,fit,bank,*,physical_heads=True):
     logits,stats=[],[]
     for batch in torch.from_numpy(x).split(64):
         w=batch.cuda()
         z=rep((w-ck["mean"])/ck["std"])["logits"]
-        z=z+old((torch.cat((z,physical(w)),1)-prev["mean"])/prev["std"])
+        if physical_heads:
+            z=z+old((torch.cat((z,physical(w)),1)-prev["mean"])/prev["std"])
         vals,r,mid,change=components(w,return_residual=True)
         logits.append(z+fit["weight"]*joint((vals-fit["mean"])/fit["std"]))
         stats.append(transient_features(r,mid,change,bank))

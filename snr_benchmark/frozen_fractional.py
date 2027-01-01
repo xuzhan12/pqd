@@ -13,6 +13,10 @@ SEEDS=(9448701,9448702,9448703)
 
 def predict(x,evaluate,bases,cuts,notch_cut):
     old=first.api.predict(x,evaluate,bases)
+    return old, finish(x,old,bases,cuts,notch_cut)
+
+
+def finish(x,old,bases,cuts,notch_cut):
     pred=old.copy()
     for a,b in first.bands.PAIRS:
         idx=np.flatnonzero(np.isin(old,[a,b]))
@@ -24,7 +28,7 @@ def predict(x,evaluate,bases,cuts,notch_cut):
     if notch_cut is not None and len(idx):
         ll=notch.score(x[idx,first.ctx.N:12*first.ctx.N],bases)
         pred[idx]=np.where(ll>notch_cut,24,14)
-    return old,pred
+    return pred
 
 
 def main():
