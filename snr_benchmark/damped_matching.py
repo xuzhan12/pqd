@@ -47,7 +47,8 @@ def extract(x,rep,ck,old,prev,joint,fit,bank,*,physical_heads=True):
     logits,stats=[],[]
     for batch in torch.from_numpy(x).split(64):
         w=batch.cuda()
-        z=rep((w-ck["mean"])/ck["std"])["logits"]
+        z=rep((w-ck['mean'])/ck['std'])
+        if isinstance(z,dict): z=z['logits']
         if physical_heads:
             z=z+old((torch.cat((z,physical(w)),1)-prev["mean"])/prev["std"])
         vals,r,mid,change=components(w,return_residual=True)

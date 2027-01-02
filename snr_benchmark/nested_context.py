@@ -44,10 +44,10 @@ def records(split):
     return clean,y
 
 
-def frozen_short(*, physical_heads=True):
+def frozen_short(*, physical_heads=True, backbone=BASE.name):
     ck,p,h,m=[torch.load(path,map_location="cuda",weights_only=True) for path in
-              (BASE/"best.pt",PHYS/"head.pt",JOINT/"head.pt",MATCH/"head.pt")]
-    rep=build_model("dual_spectral_bands",26).cuda().eval()
+              (BASE.parent/backbone/"best.pt",PHYS/"head.pt",JOINT/"head.pt",MATCH/"head.pt")]
+    rep=build_model(backbone,26).cuda().eval()
     rep.load_state_dict(ck["model"])
     first,second=[Correction(len(a["mean"])).cuda().eval() for a in (p,h)]
     first.load_state_dict(p["head"])
