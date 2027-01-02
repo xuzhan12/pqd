@@ -1,0 +1,62 @@
+{
+  "model": "dual_spectral_bands",
+  "epoch": 64,
+  "classes": [
+    "normal",
+    "sag",
+    "swell",
+    "interruption",
+    "harmonics",
+    "voltage_fluctuation",
+    "oscillatory_transient",
+    "impulsive_transient",
+    "notching",
+    "interharmonics",
+    "sag+harmonics",
+    "swell+voltage_fluctuation",
+    "interruption+impulsive_transient",
+    "sag+oscillatory_transient",
+    "swell+notching",
+    "harmonics+voltage_fluctuation",
+    "harmonics+interharmonics",
+    "voltage_fluctuation+notching",
+    "sag+harmonics+voltage_fluctuation",
+    "swell+harmonics+oscillatory_transient",
+    "interruption+voltage_fluctuation+impulsive_transient",
+    "sag+notching+interharmonics",
+    "harmonics+voltage_fluctuation+notching",
+    "sag+harmonics+voltage_fluctuation+oscillatory_transient",
+    "swell+harmonics+notching+interharmonics",
+    "interruption+harmonics+voltage_fluctuation+impulsive_transient"
+  ],
+  "x_sha256": "48bd4a6e3550e1aae5834e94d6b9176446f68a0fedb71f5eecbe5ba844552ba5",
+  "y_sha256": "6975395e74864f50785abc222ef4cddb3991b9adba9f3efbfcd0fbbd44555c36",
+  "weights_sha256": "fb1f71a84c45e4bb6d4355d74532adb5b6535fb80bb1e049dd09dc11d5bff6c6",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch": "2.7.1+cu118",
+  "numpy": "2.3.1",
+  "scipy": "1.13.0",
+  "sklearn": "1.4.2",
+  "n": 7800,
+  "correct": 7026,
+  "low": {
+    "kl": 1.0336813926696777,
+    "n_iter": 999,
+    "sha256": "4d8584a04b24b207ac5c5dc145a76a30818231bf46c6be9541281d35577fa6a9"
+  },
+  "high": {
+    "kl": 1.6174566745758057,
+    "n_iter": 999,
+    "sha256": "fee3e93dd0872b692e8e32839d6a2d3b2e79d4123ec79fd5cdae0bf27a9ea818"
+  },
+  "weighted": {
+    "kl": 0.9829996824264526,
+    "n_iter": 999,
+    "sha256": "20700684d773df226cba13de5da412bbbc8ae2a215e4442764d2d638a420b0af"
+  },
+  "head": {
+    "kl": 0.8477694988250732,
+    "n_iter": 999,
+    "sha256": "990bbec44424da3e7d66c5b99f25efbbd83a769629046381193c3314ec72a0b4"
+  }
+}
