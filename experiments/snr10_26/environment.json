@@ -1,0 +1,23 @@
+{
+  "python": "3.12.1",
+  "numpy": "2.3.1",
+  "scipy": "1.13.0",
+  "torch": "2.7.1+cu118",
+  "cuda": "11.8",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "hashes": {
+    "experiments/ieee1159_26_snr/20dB/dual_spectral_bands/best.pt": "fb1f71a84c45e4bb6d4355d74532adb5b6535fb80bb1e049dd09dc11d5bff6c6",
+    "experiments/physical_head26_20db_seed42/head.pt": "512fa3f93b626ba41e67593e1e4d4ba9316054d263c1886b0c41aaf4b05f1b19",
+    "experiments/joint_harmonic26_20db_seed42/head.pt": "ed3d067ec196988bcaa71c68973ed2476f1dabb62ae58793c59ee476713d7da8",
+    "experiments/damped_matching26_20db_seed42/head.pt": "fa1160c23a95b9686567715be8a7516d91aa0fe968c56010d58ea7e37271e0cd",
+    "experiments/paired_fhscst26_20db/metrics.json": "c62fd0024fa49f8c260242658deabf0fd300d75a462d356f00386f8582f83581",
+    "experiments/coherent_likelihood26_20db_seed42/metrics.json": "8dce137df9850dee268a15aa3196f2c58c104270aa7b7004b58426139474958e",
+    "experiments/fractional_onset26_20db/metrics.json": "b8f69fcd83c52d0d1f7815b803e727cee6709305130d200961ebe4f81930e7d7",
+    "experiments/steady_notch26_20db/metrics.json": "323ec388b6de2b0bedcfac2f748fc5da19e0b683e779b582260b42ae76e56d5c",
+    "data/ieee1159_26_seed42/X_test.npy": "5c48d069382a96418cc2a1188655c3ebbbf4bc12401d4682f0a70b8f6e836787",
+    "data/ieee1159_26_seed42/y_test.npy": "c18171e687cefb7cad8cd252a8416981b19cb60ca8f881af064db44752ec90c6",
+    "data/ieee1159_26_seed42/X_val.npy": "01d22131a3009f5712b820622fe7ace257c04f6ec62435592b01ba6aba8fdf22",
+    "data/ieee1159_26_seed42/y_val.npy": "385def83a37c9e756966596527f24d4c86078c9e588be349258da148f5599722",
+    "experiments/frozen_fractional26_20db/test.npz": "cf23f9f3ef2dcf07902fe7ccf74a8107ce2144b4eeec35580ad62646a50ee34f"
+  }
+}

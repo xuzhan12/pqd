@@ -1,0 +1,64 @@
+{
+  "20": {
+    "waveforms": "daf960649b27e7dfaf012a7fffbc6e63ee29081a22cd6915364ec54820b88799",
+    "labels": "6975395e74864f50785abc222ef4cddb3991b9adba9f3efbfcd0fbbd44555c36",
+    "n": 7800,
+    "stages": {
+      "short": {
+        "correct": 7026,
+        "accuracy": 0.9007692307692308,
+        "macro_f1": 0.9012981635980645,
+        "predictions": "791d7c3a6ca79cc1cfbe88005179c265f0c7892624a865a9ed881529a5c82d0c"
+      },
+      "middle": {
+        "correct": 7729,
+        "accuracy": 0.990897435897436,
+        "macro_f1": 0.9909357807989044,
+        "predictions": "b17fb0c358b4d287f768cf9f5629e38b215d92e7a90282629e6b2bdb0f167b74"
+      },
+      "long": {
+        "correct": 7767,
+        "accuracy": 0.9957692307692307,
+        "macro_f1": 0.9957680168728399,
+        "predictions": "182c358f3f7599837fedcb1e7e1ba46bacd1402adc6d4f2f39d15565a16f53c3"
+      },
+      "final": {
+        "correct": 7773,
+        "accuracy": 0.9965384615384615,
+        "macro_f1": 0.9965372775577047,
+        "predictions": "6322896db77da1b5c4e2a9600cba8c654e1f687499815b1e481cff2cbc9eaee9"
+      }
+    }
+  },
+  "10": {
+    "waveforms": "ab990aa58aa889cda8acf4eeba5e2f527a2923fc7bfd4f56c069333b1ff5fdaf",
+    "labels": "6975395e74864f50785abc222ef4cddb3991b9adba9f3efbfcd0fbbd44555c36",
+    "n": 7800,
+    "stages": {
+      "short": {
+        "correct": 1953,
+        "accuracy": 0.25038461538461537,
+        "macro_f1": 0.15405573724690652,
+        "predictions": "921b54f62b03c0396cf200d06045478cb7c4eb071d17a36c37578d6235db1595"
+      },
+      "middle": {
+        "correct": 2390,
+        "accuracy": 0.30641025641025643,
+        "macro_f1": 0.2202278442198796,
+        "predictions": "397e6fde209691c8c527ebe78ae951ca36d5c60bb609c71e57ffc56832eb8d0a"
+      },
+      "long": {
+        "correct": 2390,
+        "accuracy": 0.30641025641025643,
+        "macro_f1": 0.2202278442198796,
+        "predictions": "397e6fde209691c8c527ebe78ae951ca36d5c60bb609c71e57ffc56832eb8d0a"
+      },
+      "final": {
+        "correct": 2533,
+        "accuracy": 0.32474358974358974,
+        "macro_f1": 0.23185996817065482,
+        "predictions": "1e6f39911269e32d7bbd6e20eb6a414b64f557f57b3740e0eace1cb2cc7ebc05"
+      }
+    }
+  }
+}

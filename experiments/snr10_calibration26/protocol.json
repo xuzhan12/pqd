@@ -1,0 +1,17 @@
+{
+  "validation_waveforms": "ca94473bfb7b4731322175a39f1a6220f563b59928b0a29528ffca74f9a4801d",
+  "validation_labels": "3a86bc2070685ca34c0150e425d8ece4b15be911d478e92ff19c671844ef8fd4",
+  "validation_noise": [
+    42,
+    1,
+    200
+  ],
+  "scale": 3.1622776601683795,
+  "quantile": 0.99,
+  "method": "higher",
+  "test_scores": {
+    "4": "f2b9900ce52551e8dfd56e2558daa3e3744f471199ef2231ae60561bd06a3e35",
+    "12": "f96c4f4ccb6858384a46a12dec3ec4e9be4617d83c48655fe5917355df62f24f"
+  },
+  "operator": ">"
+}
